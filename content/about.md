@@ -12,102 +12,49 @@ type = "page"
 
 ## Who am I?
 
-🚀 Passionate **Software Developer**, **Architect**, and **Project/Product Manager** | **10+ Years** of Expertise in Application
-Development
+I lead engineering at [SciFY](https://scify.org/en), a non-profit that builds open-source software for people with
+disabilities, older adults, researchers and citizens. I have shipped software there for over ten years, from intern to
+**Head of Engineering**.
 
-I am a results-driven professional with a proven track record in delivering **high-quality,
-scalable, and innovative** applications.
+## What I do as an engineering leader
 
-As a **seasoned** software developer, architect, and project/product manager, I bring a wealth of experience and
-expertise
-to every project I undertake.
+- Run a remote-first team of 6 engineers: code reviews, mentoring, hiring with the CTO, onboarding.
+- Set the engineering standards: coding guidelines, code review practice, and shared CI and security checks for every
+  repository.
+- Own delivery and operations: automated tests and deployments, monitoring and alerting for every live product, so
+  releases are routine and we find problems before users report them.
+- Keep the process healthy: Agile/Scrum ceremonies, planning, and clear reporting of progress and risk to management.
 
-In general, I am excited about **clean code** and **software craftsmanship**. I strongly believe in the power of the
-community worldwide and
-therefore, I love to share my knowledge and broaden my horizons. I am particularly interested in software design and
-**Agile** practices.
+## What I build
 
-I also hold the **[Professional Scrum Master certification
-](https://www.credly.com/badges/5f65d524-4ffc-41de-9bc2-55f4e21d039a/public_url)**, which has equipped me with the
-skills to lead and coach Agile teams.
+- Web platforms and APIs, end to end: architecture, data model, back end, front end and deployment.
+- Cloud and serverless systems, including the serverless tier of an EU funding application with around 5,000 users, for
+  the European Innovation Council and SMEs Executive Agency (EISMEA).
+- AI-powered products: information extraction and search over research data, platforms that prepare training data for
+  AI models, and conversational assistants.
+- Accessible, multilingual products for web, mobile and desktop, used by people with disabilities, older adults and
+  carers.
+- Open-source tools for other developers, including
+  [Laravel Cookie Guard](https://github.com/scify/laravel-cookie-guard), a cookie-consent package with about 33,000
+  downloads.
 
-## Professional Experience
+## Earlier work I am proud of
 
-I am currently working as a **Senior Software Engineer & Project Manager** at [SciFY](https://scify.org/en), where I
-develop assistive
-technology solutions, as well as leading the educational projects of the organization.
+Games for blind children with 3D sound ([Memor-i](https://scify.org/en/project/memor-i-studio/)), a low-vision camera
+app ([ICSee](https://play.google.com/store/apps/details?id=gr.scify.icsee)), an app for people with dementia
+([Dianoia](https://dianoia.scify.org/)), and an
+[open crowdsourcing platform](https://github.com/scify/Crowdsourcing-Platform) for public participation. I also led the
+technical work of a blockchain-based marketplace for 5G network applications
+([EU EVOLVED-5G](https://evolved-5g.eu/)).
 
-I am responsible for the
-end-to-end software development life cycle, from project planning and architecture design to implementation and
-deployment.
+## Teaching and outreach
 
-I also manage cross-functional teams, ensuring that projects are delivered on time and within budget.
+For over three years I taught programming and science (STEM) to children, teenagers and adults at ActionAid Hellas.
+Since 2022 I lead and recruit the team of presenters who run AI and ethics seminars for children and teenagers at the
+Herakleidon Museum. I write about engineering practice on this blog, and I am a
+[Professional Scrum Master (PSM I)](https://www.credly.com/badges/5f65d524-4ffc-41de-9bc2-55f4e21d039a/public_url).
 
-💡 In detail, I am responsible for:
+## Contact
 
-- Technical leadership in SciFY’s assistive technologies
-- Design & development of products
-- Product development & management
-- Software Design & Architecture
-- Coordinate code reviews, testing, and deployments
-- Personnel technical training
-- Project & Product Management using Agile methodologies (Scrum, Kanban).
-
-I am also working as a **Software Architect** at [European Innovation Council](https://eic.ec.europa.eu/), where I
-design and implement robust and scalable architectures for web applications.
-
-Expertise: AWS Lambda, TypeScript, Serverless Architectures, Microservices, Cloud Computing, DevOps, CI/CD
-
-💡 Key Achievements:
-
-- Designed and implemented serverless solutions for the European Innovation Council applications.
-- Part of a cross-functional team in optimizing application performance.
-- Continuously staying updated with the latest AWS Lambda and TypeScript trends to drive innovation.
-
-## My Skills
-
-**🛠️ Technical Proficiency**
-
-Full-stack development with a focus on open-source technologies
-Expertise in backend technologies (Laravel, NodeJS, AWS Lambdas), and frontend frameworks (Vue.js)
-Database design and optimization (SQL, NoSQL)
-DevOps and CI/CD pipeline implementation (Docker, AWS Infrastructure-as-code)
-
-**💡 Architectural Vision**
-
-Proven ability to design and implement robust and scalable architectures for web applications
-Emphasis on microservices architecture and serverless computing for optimal performance and flexibility
-
-**🔧 Project/Product Management**
-
-Successful management of end-to-end software development life cycles
-Agile and Scrum methodologies for efficient project delivery
-Product strategy, road mapping, and feature prioritization for maximum business impact
-
-**📈 Results-Driven Approach**
-
-Consistent history of delivering projects on time and within budget
-Continuous improvement advocate, driving efficiency and quality in development processes
-Strong problem-solving skills and a knack for overcoming technical challenges
-
-**🤝 Collaborative Leadership**
-
-Effective communicator and collaborator with cross-functional teams
-Proven leadership skills in guiding and mentoring developers to achieve their full potential
-
-**🌐 Open Source Contributions**
-
-Active contributor to the open-source community, fostering collaboration and knowledge-sharing
-Advocate for using open-source technologies to build robust and cost-effective solutions
-
-**🌟 Passion for Innovation**
-
-Committed to staying at the forefront of technological advancements
-Enthusiastic about exploring emerging technologies and incorporating them into projects
-I am open to exciting opportunities that allow me to leverage my skills and contribute to the success of
-forward-thinking teams. Let's connect and explore how we can collaborate on innovative projects!
-
-**📫 Contact Me**
-
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/pavlosisaris/)
-or [Twitter](https://twitter.com/paulisaris) to discuss potential collaborations or just to say hi!
+I am open to conversations about engineering leadership roles and Laravel or serverless consulting. Connect with me on
+[LinkedIn](https://www.linkedin.com/in/pavlosisaris/) or [Twitter](https://twitter.com/paulisaris).
