@@ -56,5 +56,6 @@ Herakleidon Museum. I write about engineering practice on this blog, and I am a
 
 ## Contact
 
-I am open to conversations about engineering leadership roles and Laravel or serverless consulting. Connect with me on
+I am open to conversations about engineering leadership roles and consulting on software architecture and development:
+web platforms, APIs, data and cloud systems. Connect with me on
 [LinkedIn](https://www.linkedin.com/in/pavlosisaris/) or [Twitter](https://twitter.com/paulisaris).
