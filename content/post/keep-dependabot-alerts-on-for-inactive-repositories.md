@@ -3,7 +3,6 @@ title: "Keep Dependabot Alerts On for Inactive Repositories"
 date: "2026-12-03"
 tags: [ github,security,devops ]
 image: img/posts/keep-dependabot-alerts-on-for-inactive-repositories.jpg
-draft: true
 ---
 
 # Keep Dependabot Alerts On for Inactive Repositories
